@@ -21,19 +21,19 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="preload" href="fonts/archivo-narrow-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/newsreader-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/archivo-narrow-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/newsreader-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 
 <style>
 :root{padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
-@font-face{font-family:'Archivo Narrow';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/archivo-narrow-latin-500-normal.woff2) format('woff2')}
-@font-face{font-family:'Archivo Narrow';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/archivo-narrow-latin-600-normal.woff2) format('woff2')}
-@font-face{font-family:'Archivo Narrow';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/archivo-narrow-latin-700-normal.woff2) format('woff2')}
-@font-face{font-family:'Newsreader';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/newsreader-latin-400-normal.woff2) format('woff2')}
-@font-face{font-family:'Newsreader';font-style:italic;font-weight:400;font-display:swap;src:url(fonts/newsreader-latin-400-italic.woff2) format('woff2')}
-@font-face{font-family:'Newsreader';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/newsreader-latin-600-normal.woff2) format('woff2')}
-@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/ibm-plex-mono-latin-400-normal.woff2) format('woff2')}
-@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/ibm-plex-mono-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Archivo Narrow';font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/archivo-narrow-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Archivo Narrow';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/archivo-narrow-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Archivo Narrow';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/archivo-narrow-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Newsreader';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/newsreader-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Newsreader';font-style:italic;font-weight:400;font-display:swap;src:url(/fonts/newsreader-latin-400-italic.woff2) format('woff2')}
+@font-face{font-family:'Newsreader';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/newsreader-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/ibm-plex-mono-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/ibm-plex-mono-latin-500-normal.woff2) format('woff2')}
 /* Layout: a drug package insert - Highlights box, boxed warning, numbered Full Prescribing Information sections, single 66ch column with wide figure and module breakouts */
 :root{
   --paper:#fafbfc; --ink:#151a21; --muted:#5b6573; --rule:#d3d9e1; --tint:#eef2f7;
@@ -248,7 +248,9 @@ footer a{color:var(--muted)}
 <script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','2368576097306858');fbq('track','PageView');</script>
 <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=2368576097306858&amp;ev=PageView&amp;noscript=1"/></noscript>
 <style>.px-note{display:block;margin-top:.6em;font-size:.82em;opacity:.72}.px-note a{color:inherit}</style>
-<style>.use-note{display:block;margin:.6em 0 0}.use-note a{color:inherit}</style></head>
+<style>.use-note{display:block;margin:.6em 0 0}.use-note a{color:inherit}</style><style id="polish">/* readable text: 4.5 to 1 or better */
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]) :is(.px-note,.px-note a){color:#6d727a;opacity:1}}:root[data-theme="light"] :is(.px-note,.px-note a){color:#6d727a;opacity:1}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) :is(.px-note,.px-note a){color:#7a828c;opacity:1}}:root[data-theme="dark"] :is(.px-note,.px-note a){color:#7a828c;opacity:1}</style></head>
 <body><div class="wrap"><div class="mast"><span><a href="https://cold.fyi">cold.fyi</a> / <a href="/">The Pens Went Away</a> / About this site</span></div><article id="main" style="max-width:44rem;margin:2rem auto 3rem;padding:0 16px;text-align:left"><h1 style="position:static;transform:none;display:block;height:auto;width:auto;font-size:clamp(2rem,6vw,3.2rem);line-height:1.05;text-align:left;margin:0 0 1rem">About this site</h1><p>The Pens Went Away is an independent research project by <a href="https://thirdpolararch.com">Third Polar Arch</a> in Boston. It is one of the <a href="https://deepdive.cold.fyi">cold.fyi deep dives</a>.</p>
 <h2>Where the facts come from</h2>
 <p>Statements of fact link to the source they came from. Some sources were read in full and others only in part. Sources can also be wrong, and links break. Where they disagree, we try to say so.</p>

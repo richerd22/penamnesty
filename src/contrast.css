@@ -1,0 +1,3 @@
+/* readable text: 4.5 to 1 or better */
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]) :is(.px-note,.px-note a){color:#6d727a;opacity:1}}:root[data-theme="light"] :is(.px-note,.px-note a){color:#6d727a;opacity:1}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) :is(.px-note,.px-note a){color:#7a828c;opacity:1}}:root[data-theme="dark"] :is(.px-note,.px-note a){color:#7a828c;opacity:1}
